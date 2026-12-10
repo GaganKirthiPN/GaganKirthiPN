@@ -23,3 +23,9 @@
 [![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/GKPN)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+
+---
+
+## Copyright
+
+**Copyright © 2026 Gagan Kirthi P N. All Rights Reserved.** This notice applies only to original material in this repository that the author created or is legally entitled to control. Third-party code, libraries, documentation, data, trademarks and other materials remain subject to their respective owners' licences and terms. See [COPYRIGHT.md](COPYRIGHT.md) for scope and permissions.
