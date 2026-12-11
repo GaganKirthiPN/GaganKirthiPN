@@ -1,5 +1,8 @@
 name: Profile Metrics
 
+# Refreshes metrics.svg (isometric contribution calendar) for the profile README.
+# Requires repository secret METRICS_TOKEN (classic PAT; see lowlighter/metrics docs for scopes).
+
 on:
   schedule:
     - cron: "17 0 * * *" # 05:47 Asia/Kolkata
@@ -13,10 +16,15 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: profile-metrics
+  cancel-in-progress: true
+
 jobs:
   github-dashboard:
     name: Generate GitHub engineering dashboard
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - name: Generate profile metrics
         uses: lowlighter/metrics@latest
@@ -25,36 +33,10 @@ jobs:
           user: GaganKirthiPN
           filename: metrics.svg
           template: classic
-          base: header, activity, community, repositories, metadata
+          # Languages, streak and activity graphs are already shown by the README cards (Section 05),
+          # so this panel only renders the isometric calendar to avoid duplicates and empty panels.
+          base: ""
           config_timezone: Asia/Kolkata
-          config_display: columns
           config_padding: 0, 8
-          config_order: base.header, isocalendar, habits, activity, languages, notable, topics, repositories, base.activity, base.community, base.repositories, base.metadata
           plugin_isocalendar: yes
           plugin_isocalendar_duration: full-year
-          plugin_habits: yes
-          plugin_habits_from: 200
-          plugin_habits_days: 14
-          plugin_habits_facts: yes
-          plugin_habits_charts: yes
-          plugin_habits_charts_type: classic
-          plugin_habits_trim: yes
-          plugin_activity: yes
-          plugin_activity_limit: 6
-          plugin_activity_days: 30
-          plugin_activity_timestamps: yes
-          plugin_activity_filter: push, issue, pr, release, review, ref/create
-          plugin_languages: yes
-          plugin_languages_sections: most-used, recently-used
-          plugin_languages_details: lines, bytes-size, percentage
-          plugin_languages_limit: 8
-          plugin_topics: yes
-          plugin_topics_mode: labels
-          plugin_topics_sort: activity
-          plugin_topics_limit: 12
-          plugin_calendar: yes
-          plugin_calendar_limit: 1
-          plugin_notable: yes
-          plugin_notable_self: yes
-          plugin_repositories: yes
-          plugin_repositories_featured: GaganKirthiPN/embedded-engineering-roadmap,GaganKirthiPN/embedded-firmware-lab,GaganKirthiPN/c-cpp-programming-lab,GaganKirthiPN/embedded-validation-testing-lab
