@@ -1,241 +1,122 @@
 <!--
   Gagan Kirthi P N | GitHub Profile
-  Clean engineering portfolio layout.
+  Copyright © 2026 Gagan Kirthi P N. All Rights Reserved.
 -->
 
 <div align="center">
 
 # GAGAN KIRTHI P N
 
-### ELECTRICAL & ELECTRONICS ENGINEER
+**Electrical & Electronics Engineer | Embedded Systems · Electronics · IoT · Power Engineering**
 
-**Embedded Systems · Electronics · IoT · Power Engineering · R&D**
-
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-Explore_Engineering_Work-172554?style=for-the-badge&logo=vercel&logoColor=white)](https://gagankirthipn-portfoliogithubio.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-Professional_Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/gagankirthipn)
+[Portfolio](https://gagankirthipn-portfoliogithubio.vercel.app/) · [LinkedIn](https://linkedin.com/in/gagankirthipn) · [Email](mailto:gagankirthi2004@gmail.com) · [YouTube](https://youtube.com/@gagankirthi)
 
 </div>
 
 ---
 
-<table>
-<tr>
-<td width="50%" valign="top">
+## ABOUT
 
-### <img src="https://img.shields.io/badge/01-0EA5E9?style=flat-square" /> EMBEDDED ENGINEERING
+B.E. Electrical & Electronics Engineering graduate with Honours (2026), building an engineering foundation across embedded systems, electronics, IoT and electrical engineering.
 
-Microcontrollers · Firmware fundamentals · Sensor interfacing · Peripheral communication · Hardware debugging
+I use this GitHub profile as an engineering workspace: to learn fundamentals, implement and test ideas, document results, and develop projects with clear, maintainable structure.
 
-</td>
-<td width="50%" valign="top">
+**Current direction:** Embedded firmware, microcontrollers, hardware interfacing, validation and testing, power systems, and R&D.
 
-### <img src="https://img.shields.io/badge/02-0EA5E9?style=flat-square" /> ELECTRICAL SYSTEMS
+## TECHNICAL TOOLKIT
 
-Power systems · Transformers · Switchgear · Protection · Electrical measurements · Testing
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### <img src="https://img.shields.io/badge/03-0EA5E9?style=flat-square" /> SOFTWARE & TOOLS
-
-C · Embedded C · Python · MATLAB · Proteus · Keil · Git · GitHub
-
-</td>
-<td width="50%" valign="top">
-
-### <img src="https://img.shields.io/badge/04-0EA5E9?style=flat-square" /> RESEARCH & DEVELOPMENT
-
-Problem definition · Prototyping · Experimentation · Validation · Technical documentation
-
-</td>
-</tr>
-</table>
-
-<div align="center">
-
-*Understand → Design → Implement → Measure → Test → Document → Improve*
-
-</div>
-
-## PROFILE
-
-Electrical & Electronics Engineering graduate (B.E. with Honours, 2026), interested in building a strong engineering foundation across **embedded systems, electronics, IoT and electrical engineering**.
-
-I use GitHub to organize technical learning, develop implementation-focused repositories, document engineering concepts and build a structured record of projects and progress. My approach brings together engineering fundamentals, programming, hardware exploration, testing and clear documentation.
-
-- **Core direction:** Embedded systems, electronics, IoT, power engineering and R&D.
-- **Programming:** C, Embedded C and Python (basic); strengthening C/C++ fundamentals.
-- **Hardware platforms:** Arduino, ESP32, ESP8266, AT89C51, PIC16F877A and LPC2148.
-- **Engineering practice:** Circuit fundamentals, sensor integration, measurements, troubleshooting and testing.
-- **Research:** Presented an IoT-based diesel generator monitoring paper at IC3MLA 2025.
-
-## TECHNOLOGY STACK
-
-### Programming
-
-![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Embedded C](https://img.shields.io/badge/Embedded_C-334155?style=flat-square)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-
-### Microcontrollers & hardware
-
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
-![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square)
-![ESP8266](https://img.shields.io/badge/ESP8266-333333?style=flat-square)
-![8051](https://img.shields.io/badge/AT89C51-475569?style=flat-square)
-![PIC16F877A](https://img.shields.io/badge/PIC16F877A-475569?style=flat-square)
-![LPC2148](https://img.shields.io/badge/LPC2148-475569?style=flat-square)
-
-### Engineering & development software
-
-![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=flat-square&logo=mathworks&logoColor=white)
-![Proteus](https://img.shields.io/badge/Proteus-006699?style=flat-square)
-![Keil](https://img.shields.io/badge/Keil_uVision-394049?style=flat-square)
-![Arduino IDE](https://img.shields.io/badge/Arduino_IDE-00979D?style=flat-square&logo=arduino&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
-
-### Version control & workflow
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Git Bash](https://img.shields.io/badge/Git_Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-
-*Linux, Power BI, data analysis, Edge AI and TinyML are areas of ongoing learning and exploration, not claims of professional proficiency.*
-
-## ENGINEERING CAPABILITIES
-
-| Area | Skills and concepts |
+| Category | Technologies and tools |
 |---|---|
-| Embedded development | Microcontroller programming, GPIO, ADC, UART/USART, relay interfacing |
-| Hardware | Sensor integration, circuit fundamentals, PCB design and soldering |
-| IoT | Connected-device concepts, data acquisition, remote monitoring and cloud integration |
-| Electrical | Power systems, transformers, switchgear, electrical measurements and protection fundamentals |
-| Testing | Functional checks, troubleshooting, measurement instruments and technical reporting |
-| Development workflow | Git version control, repository organization, scripting and technical documentation |
+| Programming | C, Embedded C, Python (basic); C++ fundamentals in progress |
+| Microcontrollers | Arduino, ESP32, ESP8266, AT89C51, PIC16F877A, LPC2148 |
+| Embedded concepts | GPIO, ADC, UART/USART, sensor interfacing, relay interfacing |
+| Electrical & electronics | Circuit fundamentals, PCB design and soldering, power systems, transformers, switchgear, measurements |
+| Engineering software | MATLAB, Proteus, Keil µVision, Arduino IDE |
+| Development workflow | VS Code, Jupyter Notebook, Git, GitHub, Git Bash, PowerShell |
+| Web & data tools | Vercel; Python-based data analysis and Power BI learning |
 
-## SELECTED PROJECTS & RESEARCH
+**AI-assisted workflow:** I use ChatGPT as a support tool for brainstorming, planning, troubleshooting, code and documentation review, and refining development workflows. I remain responsible for engineering decisions, implementation, verification and the work I publish.
 
-<table>
-<tr>
-<td width="50%" valign="top">
+## SELECTED PROJECTS
 
-### DIGITAL SPIROMETER & MANOMETER
+### Digital Spirometer & Digital Manometer
+A respiratory-monitoring project exploring pressure measurement and physiological sensor integration for pediatric and geriatric monitoring.
 
-Respiratory monitoring project exploring pressure measurement and physiological sensor integration for pediatric and geriatric monitoring.
+**Platforms/components:** ESP32, Arduino Nano, ESP8266, pressure sensors, MAX30102, DS18B20, TFT display, OLED and I²C LCD.
 
-**Platforms and components**
+### IoT-Based Diesel Generator Monitoring
+A monitoring prototype using voltage sensing and connected-device communication to collect generator-related electrical data.
 
-ESP32 · Arduino Nano · ESP8266 · MAX30102 · DS18B20 · Pressure sensors · TFT · OLED · I²C LCD
-
-</td>
-<td width="50%" valign="top">
-
-### IoT DIESEL GENERATOR MONITORING
-
-An IoT-based monitoring project using voltage sensing and an ESP8266 to acquire and communicate generator-related electrical data.
-
-**Platforms and components**
-
-ESP8266 · ZMPT101B · ThingSpeak
+**Platforms/components:** ESP8266, ZMPT101B voltage sensor and ThingSpeak.
 
 **Research paper:** “Diesel Generator (D.G) Monitoring Using IoT for Vulnerability Assessment” — presented at IC3MLA 2025.
 
-</td>
-</tr>
-</table>
+### Solar-Based Smart Irrigation
+An academic project exploring solar-powered operation and automation for an irrigation application.
 
-### SOLAR-BASED SMART IRRIGATION
+## ENGINEERING REPOSITORIES
 
-Academic project exploring solar-powered operation and automation for an irrigation application.
+A connected set of repositories for programming, embedded development, learning resources, industry-oriented projects, datasets and validation.
 
-## ENGINEERING WORK ON GITHUB
-
-My repositories are structured as an interconnected engineering learning and development workspace. They cover programming foundations, embedded firmware, technical references, industry-oriented projects, datasets, validation and emerging embedded technologies.
-
-| Repository | Engineering focus |
+| Repository | Focus |
 |---|---|
-| [C/C++ Programming Lab](https://github.com/GaganKirthiPN/c-cpp-programming-lab) | Programming fundamentals, exercises and implementation |
-| [Embedded Engineering Roadmap](https://github.com/GaganKirthiPN/embedded-engineering-roadmap) | Structured learning path and progression |
-| [Embedded Firmware Lab](https://github.com/GaganKirthiPN/embedded-firmware-lab) | Firmware concepts and microcontroller-oriented practice |
-| [Embedded Industry Projects](https://github.com/GaganKirthiPN/embedded-industry-projects) | Industry-focused project exploration |
-| [Engineering Datasets](https://github.com/GaganKirthiPN/embedded-engineering-datasets) | Organized engineering datasets and resources |
+| [C/C++ Programming Lab](https://github.com/GaganKirthiPN/c-cpp-programming-lab) | Programming fundamentals and exercises |
+| [Embedded Engineering Roadmap](https://github.com/GaganKirthiPN/embedded-engineering-roadmap) | Structured learning path and progress |
+| [Embedded Firmware Lab](https://github.com/GaganKirthiPN/embedded-firmware-lab) | Firmware and microcontroller practice |
+| [Embedded Industry Projects](https://github.com/GaganKirthiPN/embedded-industry-projects) | Industry-oriented project exploration |
+| [Embedded Engineering Datasets](https://github.com/GaganKirthiPN/embedded-engineering-datasets) | Engineering datasets and structured resources |
 | [Embedded Systems Resources](https://github.com/GaganKirthiPN/embedded-systems-resources) | Technical references and learning material |
-| [Validation & Testing Lab](https://github.com/GaganKirthiPN/embedded-validation-testing-lab) | Testing, validation and measurement concepts |
+| [Embedded Validation & Testing Lab](https://github.com/GaganKirthiPN/embedded-validation-testing-lab) | Measurement, testing and validation |
 | [Edge AI & TinyML Lab](https://github.com/GaganKirthiPN/edge-ai-tinyml-lab) | Edge intelligence and TinyML exploration |
 
-### MY CONTRIBUTION
-
-- Defined the direction, scope and organization of the repository ecosystem.
-- Planned learning paths and connected related engineering domains.
-- Structured repository layouts, documentation, roadmaps and progress records.
-- Selected and organized technical concepts and learning references.
-- Developed and refined implementation exercises and project documentation.
-- Improved consistency, readability and maintainability through iterative revisions.
-- Used Git, GitHub and scripting workflows to manage and maintain repository updates.
-
-**Working principle:** Learn → Implement → Measure → Test → Document → Revise.
-
-*External references, open-source tools and libraries may support this work. Original project direction, authored materials, repository organization and other original contributions remain attributed to their respective creators.*
+**My contribution:** I define the learning direction, repository architecture, project scope and documentation structure; select and organize topics and references; and develop, test and refine original exercises and materials. External references, libraries and tools are acknowledged and remain subject to their owners' licences.
 
 ## EXPERIENCE & LEADERSHIP
 
 - **Kirloskar Electric Company** — Academic internship exposure in switchgear and transformer-related operations.
-- **Electrical Testing & Commissioning** — Site exposure to electrical testing, measurements, panel checks and functional testing.
+- **Electrical Testing & Commissioning** — Site exposure to electrical measurements, panel checks, functional testing and troubleshooting.
 - **IEEE Student Branch, ATME College of Engineering** — Former Student Branch Treasurer.
 - **ElectroVision** — Former Vice President, student technical club.
 - **Youth for Seva** — Student volunteer.
 
-## CURRENT LEARNING
+## LEARNING NOW
 
-Embedded C/C++ · Firmware debugging · Linux for embedded development · Hardware validation · Edge AI/TinyML · Python-based data analysis · Power BI.
+Embedded C/C++ · Firmware debugging · Linux for embedded development · Hardware validation · Edge AI/TinyML · Python data analysis.
 
-## LIVE GITHUB ENGINEERING DASHBOARD
+---
 
-The dashboard below is generated automatically with [lowlighter/metrics](https://github.com/lowlighter/metrics). It visualizes GitHub activity and repository data rather than manually entered statistics.
+## LIVE GITHUB DASHBOARD
+
+Automatically generated with [lowlighter/metrics](https://github.com/lowlighter/metrics). The visualizations below are based on GitHub profile and repository data, including detected coding-language activity, contribution history, repository topics and featured projects.
 
 <p align="center">
-  <img src="./metrics.svg" alt="Live GitHub engineering dashboard for Gagan Kirthi P N" width="100%" />
+  <img src="./metrics.svg" alt="Automatically generated GitHub activity, language and repository dashboard" width="100%" />
 </p>
 
-### WEBSITE PERFORMANCE
+<sub>Language charts are inferred from code GitHub can analyze in accessible repositories. They describe repository contents and activity, not a formal rating of proficiency. The dashboard refreshes daily and can also be run manually from GitHub Actions.</sub>
 
-Portfolio performance can be checked with Google's live Lighthouse report:
+## WEBSITE
 
-[![Run PageSpeed Insights](https://img.shields.io/badge/GOOGLE_PAGESPEED-Run_Live_Audit-4285F4?style=for-the-badge&logo=pagespeedinsights&logoColor=white)](https://pagespeed.web.dev/analysis?url=https%3A%2F%2Fgagankirthipn-portfoliogithubio.vercel.app%2F)
+[Open my portfolio](https://gagankirthipn-portfoliogithubio.vercel.app/) · [Run a live Google PageSpeed Insights audit](https://pagespeed.web.dev/analysis?url=https%3A%2F%2Fgagankirthipn-portfoliogithubio.vercel.app%2F)
 
-*Live audits provide current Lighthouse results. Automated report generation is temporarily paused while the Google API quota is reviewed.*
+<sub>PageSpeed is currently a live, on-demand audit. Automated PageSpeed report generation is paused because the Google API quota returned HTTP 429; no stale performance score is displayed here.</sub>
 
 ---
 
 <div align="center">
 
-### CONNECT & COLLABORATE
+**CONNECT & COLLABORATE**
 
-<p>
-  <a href="https://linkedin.com/in/gagankirthipn"><img src="https://img.shields.io/badge/LINKEDIN-Professional_Network-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://gagankirthipn-portfoliogithubio.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-Engineering_Work-334155?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="mailto:gagankirthi2004@gmail.com"><img src="https://img.shields.io/badge/EMAIL-Contact_Me-475569?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://youtube.com/@gagankirthi"><img src="https://img.shields.io/badge/YOUTUBE-Video_Content-B91C1C?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
-</p>
+[LinkedIn](https://linkedin.com/in/gagankirthipn) · [Portfolio](https://gagankirthipn-portfoliogithubio.vercel.app/) · [Email](mailto:gagankirthi2004@gmail.com) · [YouTube](https://youtube.com/@gagankirthi)
 
-*Open to meaningful engineering discussions, technical collaboration and learning opportunities.*
-
-**Learn with purpose · Build with discipline · Test with evidence · Document with clarity**
+*Learn with purpose · Build with discipline · Test with evidence · Document with clarity*
 
 </div>
-
----
 
 ## COPYRIGHT & INTELLECTUAL PROPERTY
 
 **Copyright © 2026 Gagan Kirthi P N. All Rights Reserved.**
 
-Original project concepts, authored documentation, repository structures, learning frameworks and other original contributions in this profile and its repositories are protected by their applicable intellectual property rights. No permission is granted to reproduce, redistribute, republish or present these original materials as another person's work without prior written permission, except where permitted by applicable law.
+Original project concepts, authored documentation, repository structures, learning frameworks and other original contributions created by me are protected by applicable intellectual property rights. No permission is granted to reproduce, redistribute, republish or present these original materials as another person's work without prior written permission, except where permitted by applicable law.
 
-Third-party software, libraries, datasets, documentation, trademarks and other referenced materials remain the property of their respective owners and are governed by their own licences and terms. This notice does not supersede those rights or licences.
+Third-party software, libraries, datasets, documentation, trademarks and referenced materials remain the property of their respective owners and are governed by their own licences and terms. This notice does not supersede those rights or licences.
