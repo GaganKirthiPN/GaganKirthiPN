@@ -11,10 +11,8 @@
 
 **Embedded Systems · Electronics · IoT · Power Engineering · R&D**
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-Visit-172554?style=for-the-badge&logo=vercel&logoColor=white)](https://gagankirthipn-portfoliogithubio.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/gagankirthipn)
-[![GitHub](https://img.shields.io/badge/GITHUB-Repositories-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GaganKirthiPN)
-[![Email](https://img.shields.io/badge/EMAIL-Contact-475569?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gagankirthi2004@gmail.com)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-Explore_Engineering_Work-172554?style=for-the-badge&logo=vercel&logoColor=white)](https://gagankirthipn-portfoliogithubio.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-Professional_Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/gagankirthipn)
 
 </div>
 
@@ -207,9 +205,11 @@ The dashboard below is generated automatically with [lowlighter/metrics](https:/
 
 ### WEBSITE PERFORMANCE
 
-<p align="center">
-  <img src="./metrics.pagespeed.svg" alt="Google PageSpeed report for my portfolio website" width="100%" />
-</p>
+Portfolio performance can be checked with Google's live Lighthouse report:
+
+[![Run PageSpeed Insights](https://img.shields.io/badge/GOOGLE_PAGESPEED-Run_Live_Audit-4285F4?style=for-the-badge&logo=pagespeedinsights&logoColor=white)](https://pagespeed.web.dev/analysis?url=https%3A%2F%2Fgagankirthipn-portfoliogithubio.vercel.app%2F)
+
+*Live audits provide current Lighthouse results. Automated report generation is temporarily paused while the Google API quota is reviewed.*
 
 ---
 
