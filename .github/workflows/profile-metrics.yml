@@ -27,7 +27,6 @@ jobs:
           template: classic
           base: header, activity, community, repositories, metadata
           config_timezone: Asia/Kolkata
-          config_theme: github_dark
           config_display: columns
           config_padding: 0, 8
           plugin_isocalendar: yes
@@ -48,8 +47,6 @@ jobs:
           plugin_activity: yes
           plugin_activity_limit: 8
           plugin_activity_days: 14
-          plugin_projects: yes
-          plugin_projects_limit: 4
           plugin_achievements: yes
           plugin_achievements_display: compact
           plugin_notable: yes
