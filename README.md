@@ -15,7 +15,7 @@
   />
 
   <img
-    src="https://avatars.githubusercontent.com/u/REPLACE_WITH_GITHUB_NUMERIC_ID?v=4"
+    src="https://github.com/GaganKirthiPN.png"
     width="112"
     height="112"
     alt="Profile avatar"
