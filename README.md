@@ -103,19 +103,63 @@
 
 ---
 
+
 ## 05 | GitHub Activity & Metrics
 
-The dashboard below is generated in this repository by GitHub Actions. It replaces third-party statistics-card embeds that were failing to load.
+A snapshot of my development activity, programming languages and contribution history. Metrics are generated automatically through GitHub Actions.
 
-<div align="center">
-  <img src="metrics.svg" width="100%" alt="GitHub metrics dashboard showing contribution calendar, programming language distribution and activity patterns"/>
-</div>
+### Programming Languages
 
 <p align="center">
-  <a href="https://github.com/GaganKirthiPN?tab=overview&from=2026-01-01&to=2026-12-31">View contribution history on GitHub</a>
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=GaganKirthiPN&layout=compact&theme=github_dark&hide_border=true&langs_count=8"
+    alt="Most used programming languages"
+    height="180"
+  />
 </p>
 
----
+### GitHub Contribution Activity
+
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=GaganKirthiPN&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&rank_icon=github"
+    alt="GitHub contribution statistics"
+    height="180"
+  />
+</p>
+
+### Contribution Streak
+
+<p align="center">
+  <img
+    src="https://streak-stats.demolab.com?user=GaganKirthiPN&theme=github-dark-blue&hide_border=true"
+    alt="GitHub contribution streak"
+    height="180"
+  />
+</p>
+
+### Contribution Calendar
+
+<p align="center">
+  <img
+    src="https://ghchart.rshah.org/39BDF8/GaganKirthiPN"
+    alt="GitHub contribution calendar"
+    width="100%"
+  />
+</p>
+
+<p align="center">
+  <a href="https://github.com/GaganKirthiPN?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories"/>
+  </a>
+  <a href="https://github.com/GaganKirthiPN?tab=activity">
+    <img src="https://img.shields.io/badge/View%20Activity-0969DA?style=for-the-badge&logo=github&logoColor=white" alt="View GitHub activity"/>
+  </a>
+</p>
+
+<p align="center">
+  <sub>Statistics are provided by external services and may occasionally be unavailable or delayed. Contribution activity reflects GitHub's displayed contribution data.</sub>
+</p>
 
 ## 06 | Professional Background
 
