@@ -104,62 +104,63 @@
 ---
 
 
-## 05 | GitHub Activity & Metrics
 
-A snapshot of my development activity, programming languages and contribution history. Metrics are generated automatically through GitHub Actions.
+## 05 | GitHub Activity & Technology Stack
 
-### Programming Languages
+A snapshot of my programming ecosystem, development tools and GitHub repository statistics.
+
+### GitHub Statistics
 
 <p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=GaganKirthiPN&layout=compact&theme=github_dark&hide_border=true&langs_count=8"
-    alt="Most used programming languages"
-    height="180"
-  />
+  <a href="https://github.com/GaganKirthiPN">
+    <img height="175"
+      src="https://github-readme-stats.vercel.app/api?username=GaganKirthiPN&show_icons=true&include_all_commits=true&rank_icon=github&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=39BDF8&icon_color=39BDF8&text_color=C9D1D9"
+      alt="GitHub statistics"/>
+  </a>
+  <a href="https://github.com/GaganKirthiPN">
+    <img height="175"
+      src="https://github-readme-stats.vercel.app/api/top-langs/?username=GaganKirthiPN&layout=donut&langs_count=7&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=39BDF8&text_color=C9D1D9"
+      alt="Programming language distribution"/>
+  </a>
 </p>
 
-### GitHub Contribution Activity
+### Programming Languages & Development Tools
 
 <p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=GaganKirthiPN&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&rank_icon=github"
-    alt="GitHub contribution statistics"
-    height="180"
-  />
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,arduino,linux,vscode,git,github&theme=dark"
+       alt="C, C++, Python, Arduino, Linux, VS Code, Git and GitHub"/>
 </p>
 
-### Contribution Streak
+### Embedded Systems & Engineering Tools
 
 <p align="center">
-  <img
-    src="https://streak-stats.demolab.com?user=GaganKirthiPN&theme=github-dark-blue&hide_border=true"
-    alt="GitHub contribution streak"
-    height="180"
-  />
+  <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32"/>
+  <img src="https://img.shields.io/badge/ESP8266-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP8266"/>
+  <img src="https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white" alt="MATLAB"/>
+  <img src="https://img.shields.io/badge/Proteus-1769AA?style=for-the-badge" alt="Proteus"/>
+  <img src="https://img.shields.io/badge/Keil_uVision-3949AB?style=for-the-badge" alt="Keil uVision"/>
 </p>
 
-### Contribution Calendar
+### Engineering Domains
 
 <p align="center">
-  <img
-    src="https://ghchart.rshah.org/39BDF8/GaganKirthiPN"
-    alt="GitHub contribution calendar"
-    width="100%"
-  />
+  <img src="https://img.shields.io/badge/Embedded_Firmware-0D1117?style=flat-square&logo=microchip&logoColor=39BDF8" alt="Embedded Firmware"/>
+  <img src="https://img.shields.io/badge/IoT-0D1117?style=flat-square&logo=arduino&logoColor=39BDF8" alt="IoT"/>
+  <img src="https://img.shields.io/badge/Electronics-0D1117?style=flat-square&logo=circuitverse&logoColor=39BDF8" alt="Electronics"/>
+  <img src="https://img.shields.io/badge/Power_Systems-0D1117?style=flat-square&logo=powerbi&logoColor=39BDF8" alt="Power Systems"/>
+  <img src="https://img.shields.io/badge/Testing_&_Validation-0D1117?style=flat-square&logo=checkmarx&logoColor=39BDF8" alt="Testing and Validation"/>
 </p>
 
 <p align="center">
   <a href="https://github.com/GaganKirthiPN?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories"/>
-  </a>
-  <a href="https://github.com/GaganKirthiPN?tab=activity">
-    <img src="https://img.shields.io/badge/View%20Activity-0969DA?style=for-the-badge&logo=github&logoColor=white" alt="View GitHub activity"/>
+    <img src="https://img.shields.io/badge/Explore_All_Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories"/>
   </a>
 </p>
 
 <p align="center">
-  <sub>Statistics are provided by external services and may occasionally be unavailable or delayed. Contribution activity reflects GitHub's displayed contribution data.</sub>
+  <sub>GitHub statistics are dynamically generated and may be subject to caching or external service availability. Language distribution represents code composition, not proficiency.</sub>
 </p>
+
 
 ## 06 | Professional Background
 
