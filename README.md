@@ -1,78 +1,97 @@
 <!--
-  Profile README — Gagan Kirthi P N
-  Built to present engineering domains, practical work, tools and learning repositories.
+  Gagan Kirthi P N | GitHub Profile
+  Clean engineering portfolio layout.
 -->
 
 <div align="center">
 
 # GAGAN KIRTHI P N
 
-### Electrical & Electronics Engineer | Embedded Systems | Electronics | IoT
+### ELECTRICAL & ELECTRONICS ENGINEER
 
-**Engineering • Implementation • Testing • Documentation • Continuous Learning**
+**Embedded Systems · Electronics · IoT · Power Engineering · R&D**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/gagankirthipn)
-[![YouTube](https://img.shields.io/badge/YouTube-Channel-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://youtube.com/@gagankirthi)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:gagankirthi2004@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-111111?style=flat-square&logo=vercel)](https://gagankirthipn-portfoliogithubio.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-Visit-172554?style=for-the-badge&logo=vercel&logoColor=white)](https://gagankirthipn-portfoliogithubio.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/gagankirthipn)
+[![GitHub](https://img.shields.io/badge/GITHUB-Repositories-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GaganKirthiPN)
+[![Email](https://img.shields.io/badge/EMAIL-Contact-475569?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gagankirthi2004@gmail.com)
 
 </div>
 
 ---
 
-## About
+<table>
+<tr>
+<td width="50%" valign="top">
 
-I am an Electrical & Electronics Engineering graduate (B.E. with Honours, 2026) interested in developing and understanding technology across **embedded systems, electronics, IoT, electrical engineering and engineering R&D**.
+### <img src="https://img.shields.io/badge/01-0EA5E9?style=flat-square" /> EMBEDDED ENGINEERING
 
-My work combines core engineering fundamentals with programming, microcontroller platforms, hardware interfacing, testing and technical documentation. I use GitHub to maintain structured learning repositories, document implementations, organize engineering references and develop projects with an emphasis on clarity, reproducibility and continuous improvement.
+Microcontrollers · Firmware fundamentals · Sensor interfacing · Peripheral communication · Hardware debugging
 
-I value the complete engineering workflow:
+</td>
+<td width="50%" valign="top">
 
-> **Understand → Design → Implement → Measure → Test → Document → Improve**
+### <img src="https://img.shields.io/badge/02-0EA5E9?style=flat-square" /> ELECTRICAL SYSTEMS
 
-- **Engineering interests:** Embedded systems, electronics, electrical systems, IoT and industrial applications.
-- **Programming:** C, Embedded C and Python; developing further skills in C++ and software fundamentals.
-- **Hardware:** Arduino, ESP32, ESP8266 and other microcontroller platforms.
-- **Engineering practice:** Circuit understanding, sensor interfacing, troubleshooting, testing and documentation.
-- **Research:** Presented a paper at IC3MLA 2025 on IoT-based diesel generator monitoring.
-- **Approach:** Build a strong foundation, implement concepts, verify results and maintain clear technical records.
+Power systems · Transformers · Switchgear · Protection · Electrical measurements · Testing
 
-## Engineering Domains
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-| Domain | Areas of interest and work |
-|---|---|
-| Embedded Systems | Microcontrollers, firmware fundamentals, peripheral interfacing, sensor integration and hardware debugging |
-| Electronics | Analog and digital electronics, circuit fundamentals, PCB design and soldering |
-| IoT & Connected Systems | ESP-based systems, data acquisition, monitoring and cloud-connected prototypes |
-| Electrical Engineering | Power systems, electrical machines, transformers, switchgear, protection and measurements |
-| Testing & Validation | Electrical testing, functional checks, troubleshooting, measurement and technical reporting |
-| Computing & Data | C/C++, Python, Linux fundamentals, SQL and data analysis exploration |
-| Research & Development | Problem definition, technical investigation, prototyping and structured documentation |
+### <img src="https://img.shields.io/badge/03-0EA5E9?style=flat-square" /> SOFTWARE & TOOLS
 
-## Technical Skills
+C · Embedded C · Python · MATLAB · Proteus · Keil · Git · GitHub
 
-### Programming and web fundamentals
+</td>
+<td width="50%" valign="top">
+
+### <img src="https://img.shields.io/badge/04-0EA5E9?style=flat-square" /> RESEARCH & DEVELOPMENT
+
+Problem definition · Prototyping · Experimentation · Validation · Technical documentation
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+*Understand → Design → Implement → Measure → Test → Document → Improve*
+
+</div>
+
+## PROFILE
+
+Electrical & Electronics Engineering graduate (B.E. with Honours, 2026), interested in building a strong engineering foundation across **embedded systems, electronics, IoT and electrical engineering**.
+
+I use GitHub to organize technical learning, develop implementation-focused repositories, document engineering concepts and build a structured record of projects and progress. My approach brings together engineering fundamentals, programming, hardware exploration, testing and clear documentation.
+
+- **Core direction:** Embedded systems, electronics, IoT, power engineering and R&D.
+- **Programming:** C, Embedded C and Python (basic); strengthening C/C++ fundamentals.
+- **Hardware platforms:** Arduino, ESP32, ESP8266, AT89C51, PIC16F877A and LPC2148.
+- **Engineering practice:** Circuit fundamentals, sensor integration, measurements, troubleshooting and testing.
+- **Research:** Presented an IoT-based diesel generator monitoring paper at IC3MLA 2025.
+
+## TECHNOLOGY STACK
+
+### Programming
 
 ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Embedded C](https://img.shields.io/badge/Embedded_C-34495E?style=flat-square)
+![Embedded C](https://img.shields.io/badge/Embedded_C-334155?style=flat-square)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=F7DF1E)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
-### Microcontrollers and hardware platforms
+### Microcontrollers & hardware
 
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
 ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square)
 ![ESP8266](https://img.shields.io/badge/ESP8266-333333?style=flat-square)
-![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-C51A4A?style=flat-square&logo=raspberrypi&logoColor=white)
-![8051](https://img.shields.io/badge/8051_MCU-34495E?style=flat-square)
-![PIC](https://img.shields.io/badge/PIC_Microcontroller-34495E?style=flat-square)
-![ARM7](https://img.shields.io/badge/ARM7_LPC2148-34495E?style=flat-square)
+![8051](https://img.shields.io/badge/AT89C51-475569?style=flat-square)
+![PIC16F877A](https://img.shields.io/badge/PIC16F877A-475569?style=flat-square)
+![LPC2148](https://img.shields.io/badge/LPC2148-475569?style=flat-square)
 
-### Engineering software and development tools
+### Engineering & development software
 
 ![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=flat-square&logo=mathworks&logoColor=white)
 ![Proteus](https://img.shields.io/badge/Proteus-006699?style=flat-square)
@@ -80,147 +99,148 @@ I value the complete engineering workflow:
 ![Arduino IDE](https://img.shields.io/badge/Arduino_IDE-00979D?style=flat-square&logo=arduino&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
 
-### Version control, platforms and workflow
+### Version control & workflow
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![Git Bash](https://img.shields.io/badge/Git_Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 
-### Engineering and development competencies
+*Linux, Power BI, data analysis, Edge AI and TinyML are areas of ongoing learning and exploration, not claims of professional proficiency.*
 
-- Microcontroller programming and peripheral interfacing
-- GPIO, ADC, UART/USART and relay interfacing
-- Sensor integration and embedded data acquisition
-- Circuit analysis and electronic hardware fundamentals
-- IoT monitoring and connected-device concepts
-- Electrical measurements and testing fundamentals
-- Debugging, troubleshooting and validation
-- Git-based version control and repository maintenance
-- Technical writing, structured documentation and learning logs
+## ENGINEERING CAPABILITIES
 
-*The technologies above represent a mix of implemented tools, academic/project exposure and ongoing learning. Listing a tool does not imply expert-level proficiency.*
-
-## Selected Projects & Research
-
-### Digital Spirometer and Digital Manometer — Respiratory Monitoring System
-A sensor-based respiratory monitoring project developed with a focus on pediatric and geriatric monitoring. The project brings together pressure sensing, physiological sensor integration, microcontrollers and display interfaces.
-
-**Platforms and components:** ESP32, Arduino Nano, ESP8266, pressure sensors, MAX30102, DS18B20, TFT display, OLED and I²C LCD.
-
-### IoT-Based Diesel Generator Monitoring
-An IoT-oriented monitoring project using an ESP8266 and voltage sensing to acquire and communicate generator-related electrical data.
-
-**Platforms and components:** ESP8266, ZMPT101B voltage sensor and ThingSpeak.
-
-**Research:** Presented *“Diesel Generator (D.G) Monitoring Using IoT for Vulnerability Assessment”* at IC3MLA 2025.
-
-### Solar-Based Smart Irrigation
-An academic project exploring solar-powered operation and automation for an irrigation application.
-
-## GitHub Engineering Work
-
-I use GitHub as an engineering workspace—not only as a place to store code. My repositories are organized around learning paths, implementation exercises, project development, engineering references, validation practices and documentation.
-
-| Repository | Focus |
+| Area | Skills and concepts |
 |---|---|
-| [embedded-engineering-roadmap](https://github.com/GaganKirthiPN/embedded-engineering-roadmap) | Structured learning path and engineering progression |
-| [embedded-firmware-lab](https://github.com/GaganKirthiPN/embedded-firmware-lab) | Embedded firmware concepts and implementation |
-| [c-cpp-programming-lab](https://github.com/GaganKirthiPN/c-cpp-programming-lab) | C/C++ programming practice and fundamentals |
-| [embedded-industry-projects](https://github.com/GaganKirthiPN/embedded-industry-projects) | Industry-oriented project exploration and implementation |
-| [embedded-engineering-datasets](https://github.com/GaganKirthiPN/embedded-engineering-datasets) | Engineering datasets and organized technical resources |
-| [embedded-systems-resources](https://github.com/GaganKirthiPN/embedded-systems-resources) | Embedded systems references and learning material |
-| [embedded-validation-testing-lab](https://github.com/GaganKirthiPN/embedded-validation-testing-lab) | Validation, testing and measurement-oriented learning |
-| [edge-ai-tinyml-lab](https://github.com/GaganKirthiPN/edge-ai-tinyml-lab) | Edge AI and TinyML exploration |
+| Embedded development | Microcontroller programming, GPIO, ADC, UART/USART, relay interfacing |
+| Hardware | Sensor integration, circuit fundamentals, PCB design and soldering |
+| IoT | Connected-device concepts, data acquisition, remote monitoring and cloud integration |
+| Electrical | Power systems, transformers, switchgear, electrical measurements and protection fundamentals |
+| Testing | Functional checks, troubleshooting, measurement instruments and technical reporting |
+| Development workflow | Git version control, repository organization, scripting and technical documentation |
 
-### My contribution and working principles
+## SELECTED PROJECTS & RESEARCH
 
-Across these repositories, my contribution focuses on:
+<table>
+<tr>
+<td width="50%" valign="top">
 
-- Defining the learning and project direction, scope and organization.
-- Developing repository structures, roadmaps and documentation.
-- Selecting, evaluating and organizing relevant technical concepts and resources.
-- Working through implementation exercises and project development.
-- Improving clarity, consistency, usability and maintainability.
-- Recording progress, revisions, testing approaches and technical observations.
-- Maintaining repository-level authorship and copyright notices for original work.
+### DIGITAL SPIROMETER & MANOMETER
 
-External documentation, open-source tools, libraries and learning resources may support the work. Their respective owners retain their rights and licences. Original repository organization, authored documentation, project direction and other original contributions are identified as such.
+Respiratory monitoring project exploring pressure measurement and physiological sensor integration for pediatric and geriatric monitoring.
 
-## Professional Experience & Leadership
+**Platforms and components**
 
-- **Electrical Testing & Commissioning exposure:** Electrical testing, measurement instruments, panel checks, breaker and protection-related functional checks, and site documentation.
-- **Kirloskar Electric Company:** Academic internship exposure in switchgear and transformer-related operations.
-- **IEEE Student Branch, ATME College of Engineering:** Former Student Branch Treasurer.
-- **ElectroVision:** Former Vice President of the student technical club.
-- **Youth for Seva:** Student volunteer.
+ESP32 · Arduino Nano · ESP8266 · MAX30102 · DS18B20 · Pressure sensors · TFT · OLED · I²C LCD
 
-## Currently Exploring
+</td>
+<td width="50%" valign="top">
 
-- Stronger C and C++ programming foundations.
-- Embedded firmware design and debugging practices.
-- Linux for embedded development.
-- Hardware validation and systematic testing.
-- Edge AI and TinyML fundamentals.
-- Python-based data analysis and SQL.
-- Power BI and engineering data visualization.
+### IoT DIESEL GENERATOR MONITORING
 
-## GitHub Activity & Statistics
+An IoT-based monitoring project using voltage sensing and an ESP8266 to acquire and communicate generator-related electrical data.
+
+**Platforms and components**
+
+ESP8266 · ZMPT101B · ThingSpeak
+
+**Research paper:** “Diesel Generator (D.G) Monitoring Using IoT for Vulnerability Assessment” — presented at IC3MLA 2025.
+
+</td>
+</tr>
+</table>
+
+### SOLAR-BASED SMART IRRIGATION
+
+Academic project exploring solar-powered operation and automation for an irrigation application.
+
+## ENGINEERING WORK ON GITHUB
+
+My repositories are structured as an interconnected engineering learning and development workspace. They cover programming foundations, embedded firmware, technical references, industry-oriented projects, datasets, validation and emerging embedded technologies.
+
+| Repository | Engineering focus |
+|---|---|
+| [C/C++ Programming Lab](https://github.com/GaganKirthiPN/c-cpp-programming-lab) | Programming fundamentals, exercises and implementation |
+| [Embedded Engineering Roadmap](https://github.com/GaganKirthiPN/embedded-engineering-roadmap) | Structured learning path and progression |
+| [Embedded Firmware Lab](https://github.com/GaganKirthiPN/embedded-firmware-lab) | Firmware concepts and microcontroller-oriented practice |
+| [Embedded Industry Projects](https://github.com/GaganKirthiPN/embedded-industry-projects) | Industry-focused project exploration |
+| [Engineering Datasets](https://github.com/GaganKirthiPN/embedded-engineering-datasets) | Organized engineering datasets and resources |
+| [Embedded Systems Resources](https://github.com/GaganKirthiPN/embedded-systems-resources) | Technical references and learning material |
+| [Validation & Testing Lab](https://github.com/GaganKirthiPN/embedded-validation-testing-lab) | Testing, validation and measurement concepts |
+| [Edge AI & TinyML Lab](https://github.com/GaganKirthiPN/edge-ai-tinyml-lab) | Edge intelligence and TinyML exploration |
+
+### MY CONTRIBUTION
+
+- Defined the direction, scope and organization of the repository ecosystem.
+- Planned learning paths and connected related engineering domains.
+- Structured repository layouts, documentation, roadmaps and progress records.
+- Selected and organized technical concepts and learning references.
+- Developed and refined implementation exercises and project documentation.
+- Improved consistency, readability and maintainability through iterative revisions.
+- Used Git, GitHub and scripting workflows to manage and maintain repository updates.
+
+**Working principle:** Learn → Implement → Measure → Test → Document → Revise.
+
+*External references, open-source tools and libraries may support this work. Original project direction, authored materials, repository organization and other original contributions remain attributed to their respective creators.*
+
+## EXPERIENCE & LEADERSHIP
+
+- **Kirloskar Electric Company** — Academic internship exposure in switchgear and transformer-related operations.
+- **Electrical Testing & Commissioning** — Site exposure to electrical testing, measurements, panel checks and functional testing.
+- **IEEE Student Branch, ATME College of Engineering** — Former Student Branch Treasurer.
+- **ElectroVision** — Former Vice President, student technical club.
+- **Youth for Seva** — Student volunteer.
+
+## CURRENT LEARNING
+
+Embedded C/C++ · Firmware debugging · Linux for embedded development · Hardware validation · Edge AI/TinyML · Python-based data analysis · Power BI.
+
+## GITHUB METRICS
 
 <div align="center">
 
 <a href="https://github.com/GaganKirthiPN">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=GaganKirthiPN&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Gagan's GitHub statistics"/>
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=GaganKirthiPN&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="GitHub profile statistics"/>
 </a>
 <a href="https://github.com/GaganKirthiPN">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GaganKirthiPN&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages"/>
-</a>
-
-<a href="https://git.io/streak-stats">
-  <img src="https://streak-stats.demolab.com?user=GaganKirthiPN&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GaganKirthiPN&layout=compact&theme=github_dark&hide_border=true" alt="Most used languages"/>
 </a>
 
 <a href="https://github.com/GaganKirthiPN">
-  <img src="https://github-profile-trophy.vercel.app/?username=GaganKirthiPN&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1" alt="GitHub trophies"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=GaganKirthiPN&theme=github-dark-blue&hide_border=true" alt="Contribution streak"/>
 </a>
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=GaganKirthiPN&theme=tokyo-night&hide_border=true)](https://github.com/GaganKirthiPN)
+<a href="https://github.com/GaganKirthiPN">
+<img src="https://github-profile-trophy.vercel.app/?username=GaganKirthiPN&theme=darkhub&no-frame=true&no-bg=true&margin-w=6&row=1" alt="GitHub achievements"/>
+</a>
 
 </div>
 
 ---
 
-## Connect
-
-I welcome opportunities to learn, collaborate and contribute to engineering projects involving embedded systems, electronics, IoT, electrical engineering, testing and R&D.
-
-- **LinkedIn:** [linkedin.com/in/gagankirthipn](https://linkedin.com/in/gagankirthipn)
-- **Portfolio:** [gagankirthipn-portfoliogithubio.vercel.app](https://gagankirthipn-portfoliogithubio.vercel.app/)
-- **YouTube:** [youtube.com/@gagankirthi](https://youtube.com/@gagankirthi)
-- **Email:** [gagankirthi2004@gmail.com](mailto:gagankirthi2004@gmail.com)
-
----
-
-## Copyright & Intellectual Property
-
-**Copyright © 2026 Gagan Kirthi P N. All Rights Reserved.**
-
-This profile and its linked repositories may contain original project concepts, repository structures, authored documentation, learning frameworks, written explanations and other original contributions created by Gagan Kirthi P N.
-
-No permission is granted to reproduce, redistribute, republish, commercially exploit or present these original materials as another person's work without prior written permission, except where applicable law permits otherwise.
-
-This notice does **not** override the licences or ownership rights of third-party software, open-source libraries, external documentation, datasets, trademarks or other materials incorporated or referenced in the repositories. Such materials remain governed by their respective owners' terms and licences. Repository-specific notices and licences determine the applicable scope.
-
----
-
 <div align="center">
+
+### LET'S CONNECT
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Gagan_Kirthi_P_N-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/gagankirthipn)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-334155?style=flat-square&logo=vercel)](https://gagankirthipn-portfoliogithubio.vercel.app/)
+[![YouTube](https://img.shields.io/badge/YouTube-GaganKirthi-FF0000?style=flat-square&logo=youtube)](https://youtube.com/@gagankirthi)
+[![Email](https://img.shields.io/badge/Email-Get_in_touch-64748B?style=flat-square&logo=gmail)](mailto:gagankirthi2004@gmail.com)
 
 **Learn with purpose. Build with discipline. Test with evidence. Document with clarity.**
 
-![Profile views](https://komarev.com/ghpvc/?username=GaganKirthiPN&style=flat-square&color=1f8acb)
+![Profile views](https://komarev.com/ghpvc/?username=GaganKirthiPN&style=flat-square&color=0EA5E9)
 
 </div>
+
+---
+
+## COPYRIGHT & INTELLECTUAL PROPERTY
+
+**Copyright © 2026 Gagan Kirthi P N. All Rights Reserved.**
+
+Original project concepts, authored documentation, repository structures, learning frameworks and other original contributions in this profile and its repositories are protected by their applicable intellectual property rights. No permission is granted to reproduce, redistribute, republish or present these original materials as another person's work without prior written permission, except where permitted by applicable law.
+
+Third-party software, libraries, datasets, documentation, trademarks and other referenced materials remain the property of their respective owners and are governed by their own licences and terms. This notice does not supersede those rights or licences.
