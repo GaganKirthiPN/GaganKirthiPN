@@ -215,16 +215,18 @@ The dashboard below is generated automatically with [lowlighter/metrics](https:/
 
 <div align="center">
 
-### LET'S CONNECT
+### CONNECT & COLLABORATE
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Gagan_Kirthi_P_N-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/gagankirthipn)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-334155?style=flat-square&logo=vercel)](https://gagankirthipn-portfoliogithubio.vercel.app/)
-[![YouTube](https://img.shields.io/badge/YouTube-GaganKirthi-FF0000?style=flat-square&logo=youtube)](https://youtube.com/@gagankirthi)
-[![Email](https://img.shields.io/badge/Email-Get_in_touch-64748B?style=flat-square&logo=gmail)](mailto:gagankirthi2004@gmail.com)
+<p>
+  <a href="https://linkedin.com/in/gagankirthipn"><img src="https://img.shields.io/badge/LINKEDIN-Professional_Network-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://gagankirthipn-portfoliogithubio.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-Engineering_Work-334155?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="mailto:gagankirthi2004@gmail.com"><img src="https://img.shields.io/badge/EMAIL-Contact_Me-475569?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://youtube.com/@gagankirthi"><img src="https://img.shields.io/badge/YOUTUBE-Video_Content-B91C1C?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
+</p>
 
-**Learn with purpose. Build with discipline. Test with evidence. Document with clarity.**
+*Open to meaningful engineering discussions, technical collaboration and learning opportunities.*
 
-![Profile views](https://komarev.com/ghpvc/?username=GaganKirthiPN&style=flat-square&color=0EA5E9)
+**Learn with purpose · Build with discipline · Test with evidence · Document with clarity**
 
 </div>
 
