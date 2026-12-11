@@ -62,7 +62,6 @@ jobs:
           filename: metrics.pagespeed.svg
           base: ""
           config_timezone: Asia/Kolkata
-          config_theme: github_dark
           config_padding: 0, 8
           plugin_pagespeed: yes
           plugin_pagespeed_url: https://gagankirthipn-portfoliogithubio.vercel.app/
