@@ -2,136 +2,165 @@
 
 <div align="center">
   <img src="./banner.svg" width="100%" alt="Gagan Kirthi P N — Electrical and Electronics Engineer"/>
-  <br/>
-  <a href="https://gagankirthipn-portfoliogithubio.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-0A66C2?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://linkedin.com/in/gagankirthipn"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:gagankirthi2004@gmail.com"><img src="https://img.shields.io/badge/EMAIL-555555?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://youtube.com/@gagankirthi"><img src="https://img.shields.io/badge/YOUTUBE-CC0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
+  <p>
+    <a href="https://gagankirthipn-portfoliogithubio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0A66C2?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+    <a href="https://linkedin.com/in/gagankirthipn"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+    <a href="mailto:gagankirthi2004@gmail.com"><img src="https://img.shields.io/badge/Email-555555?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+    <a href="https://youtube.com/@gagankirthi"><img src="https://img.shields.io/badge/YouTube-CC0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
+  </p>
 </div>
 
-<h2 align="center">⚡ ELECTRICAL & ELECTRONICS ENGINEER</h2>
+<h2 align="center">ELECTRICAL & ELECTRONICS ENGINEER</h2>
 <p align="center">
-  <img src="https://img.shields.io/badge/EMBEDDED_SYSTEMS-101820?style=flat-square&logo=espressif&logoColor=white"/>
-  <img src="https://img.shields.io/badge/ELECTRONICS-101820?style=flat-square&logo=arduino&logoColor=white"/>
-  <img src="https://img.shields.io/badge/IoT-101820?style=flat-square&logo=arduino&logoColor=white"/>
-  <img src="https://img.shields.io/badge/POWER_ENGINEERING-101820?style=flat-square&logo=lightning&logoColor=white"/>
-  <br/>
-  <sub>B.E. Electrical & Electronics Engineering (Honours) · Class of 2026</sub>
+  <b>Embedded Systems · Electronics · IoT · Power Engineering · Testing & Validation</b><br/>
+  <sub>B.E. Electrical & Electronics Engineering (Honours) · ATME College of Engineering · Class of 2026</sub>
 </p>
 
 ---
 
-<h3 align="center">🧩 TECHNOLOGY STACK</h3>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,python,arduino,raspberrypi,matlab,git,github,linux,vscode,vercel&theme=dark&perline=11" alt="Technology and development tools"/>
-</p>
-<p align="center">
-  <img src="https://img.shields.io/badge/ESP32-000000?style=flat-square&logo=espressif&logoColor=E7352C"/>
-  <img src="https://img.shields.io/badge/ESP8266-000000?style=flat-square&logo=espressif&logoColor=E7352C"/>
-  <img src="https://img.shields.io/badge/Proteus-174A7E?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Keil_µVision-00599C?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=111111"/>
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white"/>
+<h3 align="center">01 · ENGINEERING JOURNEY</h3>
+<table>
+  <tr>
+    <td width="22%" align="center"><b>2022 — 2026</b></td>
+    <td><b>B.E. Electrical & Electronics Engineering (Honours)</b><br/>ATME College of Engineering, Mysore · VTU</td>
+  </tr>
+  <tr>
+    <td align="center"><b>Industry exposure</b></td>
+    <td><b>Kirloskar Electric Company</b> — Academic internship in Switchgear & Transformers</td>
+  </tr>
+  <tr>
+    <td align="center"><b>Field exposure</b></td>
+    <td><b>Electrical Testing & Commissioning</b> — Site testing, measurements, panels and protection systems</td>
+  </tr>
+  <tr>
+    <td align="center"><b>Leadership</b></td>
+    <td><b>IEEE Student Branch</b> — Former Treasurer · <b>ElectroVision</b> — Former Vice President · <b>Youth for Seva</b> — Volunteer</td>
+  </tr>
+</table>
+
+<h3 align="center">02 · ENGINEERING TOOLKIT</h3>
+
+**Programming languages**
+
+<p>
+  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C"/>
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>
+  <img src="https://img.shields.io/badge/Python_Basics-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/Embedded_C-176B87?style=for-the-badge" alt="Embedded C"/>
 </p>
 
-<h3 align="center">🛠️ ENGINEERING DOMAINS</h3>
-<p align="center">
-  <img src="https://img.shields.io/badge/Microcontrollers-152238?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Firmware-152238?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Sensors_%26_Interfaces-152238?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/PCB_%26_Circuits-152238?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Testing_%26_Validation-152238?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Power_Systems-152238?style=for-the-badge"/>
+**Microcontrollers & embedded platforms**
+
+<p>
+  <img src="https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white" alt="Arduino"/>
+  <img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white" alt="ESP32"/>
+  <img src="https://img.shields.io/badge/ESP8266-E7352C?style=flat-square&logo=espressif&logoColor=white" alt="ESP8266"/>
+  <img src="https://img.shields.io/badge/8051_AT89C51-34495E?style=flat-square" alt="8051 AT89C51"/>
+  <img src="https://img.shields.io/badge/PIC16F877A-34495E?style=flat-square" alt="PIC16F877A"/>
+  <img src="https://img.shields.io/badge/LPC2148-34495E?style=flat-square" alt="LPC2148"/>
+</p>
+
+**Engineering software & developer tools**
+
+<p>
+  <img src="https://img.shields.io/badge/MATLAB-0076A8?style=flat-square&logo=mathworks&logoColor=white" alt="MATLAB"/>
+  <img src="https://img.shields.io/badge/Proteus-174A7E?style=flat-square" alt="Proteus"/>
+  <img src="https://img.shields.io/badge/Keil_uVision-00599C?style=flat-square" alt="Keil µVision"/>
+  <img src="https://img.shields.io/badge/Arduino_IDE-00979D?style=flat-square&logo=arduino&logoColor=white" alt="Arduino IDE"/>
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="Visual Studio Code"/>
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter"/>
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=111111" alt="Power BI"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=111111" alt="Linux"/>
+  <img src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white" alt="PowerShell"/>
+</p>
+
+**Core engineering areas**
+
+<p>
+  <img src="https://img.shields.io/badge/Circuit_Design-152238?style=flat-square" alt="Circuit Design"/>
+  <img src="https://img.shields.io/badge/PCB_Design_%26_Soldering-152238?style=flat-square" alt="PCB Design and Soldering"/>
+  <img src="https://img.shields.io/badge/GPIO_%7C_ADC_%7C_UART-152238?style=flat-square" alt="GPIO ADC UART"/>
+  <img src="https://img.shields.io/badge/Sensor_%26_Relay_Interfacing-152238?style=flat-square" alt="Sensor and Relay Interfacing"/>
+  <img src="https://img.shields.io/badge/Power_Systems-152238?style=flat-square" alt="Power Systems"/>
+  <img src="https://img.shields.io/badge/Transformers_%26_Switchgear-152238?style=flat-square" alt="Transformers and Switchgear"/>
+  <img src="https://img.shields.io/badge/Testing_%26_Validation-152238?style=flat-square" alt="Testing and Validation"/>
 </p>
 
 ---
 
-<h3 align="center">🚀 FEATURED ENGINEERING WORK</h3>
-
+<h3 align="center">03 · SELECTED ENGINEERING PROJECTS</h3>
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3 align="center">🫁 Digital Spirometer & Manometer</h3>
-      <p align="center"><img src="https://img.shields.io/badge/ESP32-000000?logo=espressif&logoColor=white"/> <img src="https://img.shields.io/badge/Sensors-176B87"/> <img src="https://img.shields.io/badge/Embedded_C-00599C"/></p>
-      <p align="center">Respiratory monitoring · Pressure measurement · Physiological sensor integration</p>
+      <h3>🫁 Digital Spirometer & Digital Manometer</h3>
+      <p><b>Respiratory monitoring system</b></p>
+      <p>Pressure measurement and physiological sensor integration for pediatric and geriatric monitoring.</p>
+      <sub>ESP32 · Arduino Nano · ESP8266 · Pressure sensors · MAX30102 · DS18B20 · TFT / OLED / I²C LCD</sub>
     </td>
     <td width="50%" valign="top">
-      <h3 align="center">⚡ IoT Diesel Generator Monitor</h3>
-      <p align="center"><img src="https://img.shields.io/badge/ESP8266-000000?logo=espressif&logoColor=white"/> <img src="https://img.shields.io/badge/ZMPT101B-176B87"/> <img src="https://img.shields.io/badge/ThingSpeak-0076A8"/></p>
-      <p align="center">Voltage sensing · Connected monitoring · Vulnerability assessment</p>
+      <h3>⚡ IoT Diesel Generator Monitoring</h3>
+      <p><b>Connected electrical monitoring</b></p>
+      <p>Voltage sensing and remote monitoring using an ESP8266 and ThingSpeak platform.</p>
+      <sub>ESP8266 · ZMPT101B · ThingSpeak · IoT</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3 align="center">☀️ Solar Smart Irrigation</h3>
-      <p align="center"><img src="https://img.shields.io/badge/Solar_Energy-E6A700?logo=solarpower&logoColor=111111"/> <img src="https://img.shields.io/badge/Automation-176B87"/></p>
-      <p align="center">Solar-powered operation · Irrigation automation</p>
+      <h3>☀️ Solar Smart Irrigation</h3>
+      <p><b>Solar-powered automation</b></p>
+      <p>Automated irrigation concept integrating solar energy and control.</p>
     </td>
     <td width="50%" valign="top">
-      <h3 align="center">📄 Research · IC3MLA 2025</h3>
-      <p align="center"><img src="https://img.shields.io/badge/IoT_Research-6A3FC8"/> <img src="https://img.shields.io/badge/Power_Monitoring-176B87"/></p>
-      <p align="center">“Diesel Generator (D.G) Monitoring Using IoT for Vulnerability Assessment”</p>
+      <h3>📄 Research · IC3MLA 2025</h3>
+      <p><b>Conference paper presentation</b></p>
+      <p>“Diesel Generator (D.G) Monitoring Using IoT for Vulnerability Assessment”.</p>
     </td>
   </tr>
 </table>
 
-<h3 align="center">📚 MY ENGINEERING REPOSITORIES</h3>
+<h3 align="center">04 · ENGINEERING REPOSITORIES</h3>
 <table>
   <tr>
-    <td align="center" width="25%"><a href="https://github.com/GaganKirthiPN/c-cpp-programming-lab"><img src="https://img.shields.io/badge/C%2FC%2B%2B-LAB-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/></a></td>
-    <td align="center" width="25%"><a href="https://github.com/GaganKirthiPN/embedded-engineering-roadmap"><img src="https://img.shields.io/badge/ENGINEERING-ROADMAP-2878B5?style=for-the-badge&logo=roadmapdotsh&logoColor=white"/></a></td>
-    <td align="center" width="25%"><a href="https://github.com/GaganKirthiPN/embedded-firmware-lab"><img src="https://img.shields.io/badge/FIRMWARE-LAB-168B75?style=for-the-badge&logo=espressif&logoColor=white"/></a></td>
-    <td align="center" width="25%"><a href="https://github.com/GaganKirthiPN/embedded-industry-projects"><img src="https://img.shields.io/badge/INDUSTRY-PROJECTS-6A3FC8?style=for-the-badge&logo=github&logoColor=white"/></a></td>
+    <td width="50%" valign="top"><a href="https://github.com/GaganKirthiPN/embedded-engineering-roadmap"><b>🧭 Embedded Engineering Roadmap</b></a><br/><sub>Structured learning path, milestones and progression</sub></td>
+    <td width="50%" valign="top"><a href="https://github.com/GaganKirthiPN/c-cpp-programming-lab"><b>💻 C / C++ Programming Lab</b></a><br/><sub>Programming fundamentals, exercises and practice</sub></td>
   </tr>
   <tr>
-    <td align="center"><a href="https://github.com/GaganKirthiPN/embedded-engineering-datasets"><img src="https://img.shields.io/badge/ENGINEERING-DATASETS-2878B5?style=for-the-badge&logo=databricks&logoColor=white"/></a></td>
-    <td align="center"><a href="https://github.com/GaganKirthiPN/embedded-systems-resources"><img src="https://img.shields.io/badge/EMBEDDED-RESOURCES-168B75?style=for-the-badge&logo=bookstack&logoColor=white"/></a></td>
-    <td align="center"><a href="https://github.com/GaganKirthiPN/embedded-validation-testing-lab"><img src="https://img.shields.io/badge/VALIDATION-TESTING-6A3FC8?style=for-the-badge&logo=checkmarx&logoColor=white"/></a></td>
-    <td align="center"><a href="https://github.com/GaganKirthiPN/edge-ai-tinyml-lab"><img src="https://img.shields.io/badge/EDGE_AI-TINYML-2878B5?style=for-the-badge&logo=tensorflow&logoColor=white"/></a></td>
+    <td valign="top"><a href="https://github.com/GaganKirthiPN/embedded-firmware-lab"><b>⚙️ Embedded Firmware Lab</b></a><br/><sub>Microcontroller firmware and peripheral experiments</sub></td>
+    <td valign="top"><a href="https://github.com/GaganKirthiPN/embedded-industry-projects"><b>🏭 Embedded Industry Projects</b></a><br/><sub>Applied engineering projects and implementation</sub></td>
+  </tr>
+  <tr>
+    <td valign="top"><a href="https://github.com/GaganKirthiPN/embedded-engineering-datasets"><b>🗃️ Embedded Engineering Datasets</b></a><br/><sub>Datasets for engineering analysis and experimentation</sub></td>
+    <td valign="top"><a href="https://github.com/GaganKirthiPN/embedded-systems-resources"><b>📚 Embedded Systems Resources</b></a><br/><sub>Curated technical references and learning resources</sub></td>
+  </tr>
+  <tr>
+    <td valign="top"><a href="https://github.com/GaganKirthiPN/embedded-validation-testing-lab"><b>🧪 Embedded Validation & Testing Lab</b></a><br/><sub>Verification, test methods and validation practice</sub></td>
+    <td valign="top"><a href="https://github.com/GaganKirthiPN/edge-ai-tinyml-lab"><b>🧠 Edge AI & TinyML Lab</b></a><br/><sub>Learning and experiments in edge intelligence</sub></td>
   </tr>
 </table>
 
----
-
-<h3 align="center">📊 GITHUB ENGINEERING DASHBOARD</h3>
-<p align="center">
-  <img src="./metrics.svg" width="100%" alt="GitHub contribution, language, repository and activity dashboard"/>
-</p>
-
-<p align="center">
-  <a href="https://github.com/GaganKirthiPN"><img src="https://github-profile-trophy.vercel.app/?username=GaganKirthiPN&theme=onestar&no-frame=true&no-bg=true&margin-w=8&row=1" alt="GitHub profile trophies"/></a>
-</p>
+<p align="center"><sub>Learning loop: Learn → Implement → Measure → Test → Document → Revise</sub></p>
 
 ---
 
-<h3 align="center">🏢 EXPERIENCE & LEADERSHIP</h3>
+<h3 align="center">05 · LIVE GITHUB ENGINEERING DASHBOARD</h3>
+<p align="center"><sub>Automatically refreshed with GitHub Actions · Local time zone: Asia/Kolkata</sub></p>
 <p align="center">
-  <img src="https://img.shields.io/badge/Kirloskar_Electric-Internship-1F6FEB?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Electrical_Testing_%26_Commissioning-Engineering-168B75?style=flat-square"/>
-  <img src="https://img.shields.io/badge/IEEE-Former_Treasurer-00629B?style=flat-square&logo=ieee&logoColor=white"/>
-  <img src="https://img.shields.io/badge/ElectroVision-Former_Vice_President-6A3FC8?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Youth_for_Seva-Volunteer-E6A700?style=flat-square"/>
+  <img src="./metrics.svg" width="100%" alt="Live GitHub metrics: contribution calendar, coding languages, activity and repository insights"/>
+</p>
+<p align="center">
+  <a href="https://github.com/GaganKirthiPN"><img src="https://github-profile-trophy-winning.vercel.app/?username=GaganKirthiPN&theme=onestar&no-frame=true&no-bg=true&margin-w=8&row=1" alt="GitHub profile achievements"/></a>
 </p>
 
-<h3 align="center">🤖 ENGINEERING WORKFLOW</h3>
-<p align="center">
-  <img src="https://img.shields.io/badge/IDEATE-1B2A41?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/BUILD-164E63?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/TEST-166534?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/DOCUMENT-4C1D95?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/IMPROVE-7C2D12?style=for-the-badge"/>
-</p>
-<p align="center">
-  <sub>AI-assisted planning, research and review · Engineering decisions, implementation and verification by me</sub>
-</p>
+---
 
-<h3 align="center">🌐 CONNECT</h3>
+<h3 align="center">06 · CONNECT</h3>
 <p align="center">
-  <a href="https://gagankirthipn-portfoliogithubio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0A66C2?style=for-the-badge&logo=vercel&logoColor=white"/></a>
-  <a href="https://linkedin.com/in/gagankirthipn"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:gagankirthi2004@gmail.com"><img src="https://img.shields.io/badge/Email-555555?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://youtube.com/@gagankirthi"><img src="https://img.shields.io/badge/YouTube-CC0000?style=for-the-badge&logo=youtube&logoColor=white"/></a>
+  <a href="https://gagankirthipn-portfoliogithubio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0A66C2?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://linkedin.com/in/gagankirthipn"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:gagankirthi2004@gmail.com"><img src="https://img.shields.io/badge/Email-555555?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://youtube.com/@gagankirthi"><img src="https://img.shields.io/badge/YouTube-CC0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
 </p>
 
 <p align="center"><sub>Copyright © 2026 Gagan Kirthi P N · All Rights Reserved</sub></p>
