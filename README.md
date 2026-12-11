@@ -8,7 +8,9 @@
 
 <div align="center">
 
-<img src="assets/profile-banner.jpg" width="100%" alt="Gagan Kirthi P N — Electrical and Electronics Engineer, embedded systems and electronics workspace"/>
+<img src="assets/profile-banner.png"
+     alt="Gagan Kirthi P N - Electrical and Electronics Engineer"
+     width="100%">
 
 <p>
   <a href="https://github.com/GaganKirthiPN">GitHub</a> ·
