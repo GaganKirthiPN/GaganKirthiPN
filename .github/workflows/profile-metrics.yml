@@ -1,11 +1,8 @@
 name: Profile Metrics
 
-# Refreshes metrics.svg (isometric contribution calendar) for the profile README.
-# Requires repository secret METRICS_TOKEN (classic PAT; see lowlighter/metrics docs for scopes).
-
 on:
   schedule:
-    - cron: "17 0 * * *" # 05:47 Asia/Kolkata
+    - cron: "17 0 * * *" # Daily at 05:47 Asia/Kolkata
   workflow_dispatch:
   push:
     branches:
@@ -15,6 +12,8 @@ on:
 
 permissions:
   contents: write
+  pull-requests: read
+  issues: read
 
 concurrency:
   group: profile-metrics
@@ -22,21 +21,27 @@ concurrency:
 
 jobs:
   github-dashboard:
-    name: Generate GitHub engineering dashboard
+    name: Generate GitHub profile metrics
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
-      - name: Generate profile metrics
+      - name: Generate metrics dashboard
         uses: lowlighter/metrics@latest
         with:
-          token: ${{ secrets.METRICS_TOKEN }}
+          token: ${{ secrets.METRICS_TOKEN || github.token }}
           user: GaganKirthiPN
           filename: metrics.svg
           template: classic
-          # Languages, streak and activity graphs are already shown by the README cards (Section 05),
-          # so this panel only renders the isometric calendar to avoid duplicates and empty panels.
           base: ""
           config_timezone: Asia/Kolkata
-          config_padding: 0, 8
+          config_padding: 8
           plugin_isocalendar: yes
           plugin_isocalendar_duration: full-year
+          plugin_languages: yes
+          plugin_languages_limit: 8
+          plugin_languages_sections: most-used
+          plugin_languages_details: percentage
+          plugin_habits: yes
+          plugin_habits_facts: yes
+          plugin_habits_charts: yes
+          plugin_habits_days: 14
