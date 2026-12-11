@@ -13,8 +13,8 @@
 <p align="center">
   <img src="https://img.shields.io/badge/EMBEDDED_SYSTEMS-101820?style=flat-square&logo=espressif&logoColor=white"/>
   <img src="https://img.shields.io/badge/ELECTRONICS-101820?style=flat-square&logo=arduino&logoColor=white"/>
-  <img src="https://img.shields.io/badge/IoT-101820?style=flat-square&logo= InternetofThings&logoColor=white"/>
-  <img src="https://img.shields.io/badge/POWER_ENGINEERING-101820?style=flat-square&logo= برق&logoColor=white"/>
+  <img src="https://img.shields.io/badge/IoT-101820?style=flat-square&logo=arduino&logoColor=white"/>
+  <img src="https://img.shields.io/badge/POWER_ENGINEERING-101820?style=flat-square&logo=lightning&logoColor=white"/>
   <br/>
   <sub>B.E. Electrical & Electronics Engineering (Honours) · Class of 2026</sub>
 </p>
@@ -65,7 +65,7 @@
   <tr>
     <td width="50%" valign="top">
       <h3 align="center">☀️ Solar Smart Irrigation</h3>
-      <p align="center"><img src="https://img.shields.io/badge/Solar_Energy-E6A700?logo= opensourcehardware&logoColor=111111"/> <img src="https://img.shields.io/badge/Automation-176B87"/></p>
+      <p align="center"><img src="https://img.shields.io/badge/Solar_Energy-E6A700?logo=solarpower&logoColor=111111"/> <img src="https://img.shields.io/badge/Automation-176B87"/></p>
       <p align="center">Solar-powered operation · Irrigation automation</p>
     </td>
     <td width="50%" valign="top">
