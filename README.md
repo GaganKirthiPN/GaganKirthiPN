@@ -197,26 +197,19 @@ My repositories are structured as an interconnected engineering learning and dev
 
 Embedded C/C++ · Firmware debugging · Linux for embedded development · Hardware validation · Edge AI/TinyML · Python-based data analysis · Power BI.
 
-## GITHUB METRICS
+## LIVE GITHUB ENGINEERING DASHBOARD
 
-<div align="center">
+The dashboard below is generated automatically with [lowlighter/metrics](https://github.com/lowlighter/metrics). It visualizes GitHub activity and repository data rather than manually entered statistics.
 
-<a href="https://github.com/GaganKirthiPN">
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=GaganKirthiPN&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="GitHub profile statistics"/>
-</a>
-<a href="https://github.com/GaganKirthiPN">
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GaganKirthiPN&layout=compact&theme=github_dark&hide_border=true" alt="Most used languages"/>
-</a>
+<p align="center">
+  <img src="./metrics.svg" alt="Live GitHub engineering dashboard for Gagan Kirthi P N" width="100%" />
+</p>
 
-<a href="https://github.com/GaganKirthiPN">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=GaganKirthiPN&theme=github-dark-blue&hide_border=true" alt="Contribution streak"/>
-</a>
+### WEBSITE PERFORMANCE
 
-<a href="https://github.com/GaganKirthiPN">
-<img src="https://github-profile-trophy.vercel.app/?username=GaganKirthiPN&theme=darkhub&no-frame=true&no-bg=true&margin-w=6&row=1" alt="GitHub achievements"/>
-</a>
-
-</div>
+<p align="center">
+  <img src="./metrics.pagespeed.svg" alt="Google PageSpeed report for my portfolio website" width="100%" />
+</p>
 
 ---
 
