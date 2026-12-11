@@ -66,4 +66,5 @@ jobs:
           plugin_pagespeed: yes
           plugin_pagespeed_url: https://gagankirthipn-portfoliogithubio.vercel.app/
           plugin_pagespeed_detailed: yes
+          # Uses the dedicated Google PageSpeed API key stored in repository secrets.
           plugin_pagespeed_token: ${{ secrets.PAGESPEED_TOKEN }}
