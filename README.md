@@ -90,6 +90,7 @@
       An independent engineering research project investigating the complete physical ecosystem behind artificial intelligence: land and site development, electricity generation and distribution, data-centre power systems, semiconductor manufacturing, cooling and water infrastructure, networking, operations, maintenance, environmental impacts and the people across the supply chain.
       <br/><br/>
       <sub>Primary focus: Electrical &amp; Electronics Engineering · Data-centre infrastructure · Energy and water sustainability · Embedded monitoring</sub><br/>
+      <sub>Real-world infrastructure dataset: company and campus case studies covering site footprint, power capacity, water metrics, cooling, hardware, delivery partners, workforce and AI workloads — with source links, reporting periods and confidence labels.</sub><br/>
       <sub>Status: Research and project architecture in development</sub>
     </td>
   </tr>
