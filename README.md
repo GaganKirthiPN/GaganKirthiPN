@@ -84,6 +84,15 @@
       <sub>Repository: not currently public</sub>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <b>Behind the Intelligence — The Physical Infrastructure of AI</b><br/>
+      An independent engineering research project investigating the complete physical ecosystem behind artificial intelligence: land and site development, electricity generation and distribution, data-centre power systems, semiconductor manufacturing, cooling and water infrastructure, networking, operations, maintenance, environmental impacts and the people across the supply chain.
+      <br/><br/>
+      <sub>Primary focus: Electrical &amp; Electronics Engineering · Data-centre infrastructure · Energy and water sustainability · Embedded monitoring</sub><br/>
+      <sub>Status: Research and project architecture in development</sub>
+    </td>
+  </tr>
 </table>
 
 ---
